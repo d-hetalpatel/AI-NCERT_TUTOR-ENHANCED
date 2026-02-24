@@ -1,0 +1,21 @@
+# Web Interface
+streamlit
+
+# PDF and File Processing
+PyMuPDF
+gdown
+requests
+
+# Vector Search and Embeddings
+faiss-cpu
+sentence-transformers
+numpy
+
+# Machine Learning & LLM
+torch
+transformers
+accelerate
+langchain-text-splitters
+
+# Utilities
+pickle5; python_version < "3.8"
